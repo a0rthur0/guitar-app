@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuitarPath - Guitar Study Curriculum</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'system-ui', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            background-color: #0d0d0d;
+            color: #e8e8e8;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .app-container {
+            display: flex;
+            height: 100vh;
+            width: 100vw;
+        }
+
+        .sidebar {
+            width: 240px;
+            background-color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            position: fixed;
+            overflow-y: auto;
+            padding: 20px 0;
+            border-right: 1px solid #333;
+        }
+
+        .sidebar-header {
+            padding: 0 20px 20px;
+            border-bottom: 1px solid #333;
+            margin-bottom: 20px;
+        }
+
+        .app-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 600;
+            font-size: 1.5rem;
+            color: #e8e8e8;
+        }
+
+        .guitar-pick-icon {
+            fill: #C8860A;
+        }
+
+        .sidebar-content {
+            flex: 1;
+            overflow-y: auto;
+        }
+
+        .category-section {
+            margin-bottom: 20px;
+        }
+
+        .category-title {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            color: #C8860A;
+            padding: 0 20px 10px;
+            letter-spacing: 1px;
+        }
+
+        .module-list {
+            list-style-type: none;
+        }
+
+        .module-item {
+            padding: 12px 20px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-left: 3px solid transparent;
+        }
+
+        .module-item:hover {
+            background-color: #222;
+        }
+
+        .module-item.active {
+            background-color: #222;
+            border-left: 3px solid #C8860A;
+        }
+
+        .module-info {
+            flex: 1;
+        }
+
+        .module-title {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1rem;
+            margin-bottom: 4px;
+            color: #e8e8e8;
+        }
+
+        .module-progress {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .progress-text {
+            font-size: 0.8rem;
+            color: #8a8a8a;
+        }
+
+        .complete-icon {
+            color: #2d7a3a;
+            font-weight: bold;
+        }
+
+        .progress-bar-container {
+            padding: 20px;
+            border-top: 1px solid #333;
+            margin-top: auto;
+        }
+
+        .progress-text {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #e8e8e8;
+            font-size: 0.9rem;
+        }
+
+        .progress-bar {
+            height: 8px;
+            background-color: #333;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background-color: #C8860A;
+            border-radius: 4px;
+            transition: width 0.3s;
+        }
+
+        .progress-percentage {
+            text-align: center;
+            color: #C8860A;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .main-content {
+            flex: 1;
+            margin-left: 240px;
+            height: 100vh;
+            overflow-y: auto;
+            padding: 30px;
+        }
+
+        .module-header {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #333;
+        }
+
+        .module-title {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #e8e8e8;
+        }
+
+        .module-subtitle {
+            font-size: 1.1rem;
+            color: #C8860A;
+            margin-bottom: 15px;
+        }
+
+        .module-badge {
+            display: inline-block;
+            background-color: #222;
+            padding: 6px 12px;
+            border-radius: 4px;
+            border: 1px solid #333;
+            font-size: 0.9rem;
+            color: #C8860A;
+        }
+
+        .theory-block {
+            background-color: #1a1a1a;
+            border-left: 4px solid #C8860A;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .theory-content {
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        .lessons-container {
+            margin-bottom: 40px;
+        }
+
+        .lessons-title {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #e8e8e8;
+        }
+
+        .lesson-card {
+            background-color: #1a1a1a;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            border-left: 3px solid #333;
+            overflow: hidden;
+            transition: all 0.2s;
+        }
+
+        .lesson-card.expanded {
+            border-left: 3px solid #C8860A;
+        }
+
+        .lesson-card.completed {
+            border-left: 3px solid #2d7a3a;
+        }
+
+        .lesson-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            cursor: pointer;
+            background-color: #222;
+            transition: background-color 0.2s;
+        }
+
+        .lesson-header:hover {
+            background-color: #2a2a2a;
+        }
+
+        .lesson-title {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.1rem;
+            margin: 0;
+            color: #e8e8e8;
+        }
+
+        .expand-icon, .complete-icon {
+            font-size: 1.2rem;
+            color: #C8860A;
+        }
+
+        .lesson-content {
+            padding: 20px;
+            border-top: 1px solid #333;
+        }
+
+        .lesson-description, .lesson-practice p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .lesson-tabs {
+            margin: 20px 0;
+        }
+
+        .lesson-tips ul {
+            margin: 10px 0 15px 20px;
+        }
+
+        .lesson-tips li {
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .lesson-actions {
+            margin-top: 20px;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .mark-complete-button {
+            background-color: #2d7a3a;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: background-color 0.2s;
+        }
+
+        .mark-complete-button:hover {
+            background-color: #3da34c;
+        }
+
+        .tab-display {
+            position: relative;
+            background-color: #1e1e1e;
+            border-radius: 4px;
+            margin: 10px 0;
+            overflow: hidden;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+
+        .tab-content {
+            padding: 15px;
+            margin: 0;
+            white-space: pre;
+            overflow-x: auto;
+        }
+
+        .copy-button {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.8rem;
+        }
+
+        .copy-button:hover {
+            background-color: #444;
+        }
+
+        .chord-diagram {
+            background-color: #1a1a1a;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            border: 1px solid #333;
+        }
+
+        .chord-name {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.3rem;
+            text-align: center;
+            margin-bottom: 15px;
+            color: #e8e8e8;
+        }
+
+        .diagram-container {
+            position: relative;
+            display: flex;
+            flex-direction: row;
+        }
+
+        .fret-numbers {
+            display: flex;
+            flex-direction: column;
+            padding: 16px 0 5px 0;
+            width: 30px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #8a8a8a;
+        }
+
+        .fret-number {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .strings-container {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .string-row {
+            display: flex;
+            align-items: center;
+            height: 32px;
+            position: relative;
+        }
+
+        .string-line {
+            position: absolute;
+            left: 30px;
+            right: 0;
+            height: 1px;
+            background-color: #8a8a8a;
+        }
+
+        .fret-marker {
+            width: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            height: 100%;
+        }
+
+        .muted-string,
+        .open-string {
+            font-weight: bold;
+            color: #C8860A;
+            text-align: center;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: #222;
+        }
+
+        .fret-dot {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #C8860A;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .finger-number {
+            color: white;
+            font-weight: bold;
+            font-size: 0.8rem;
+        }
+
+        .empty-fret {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #333;
+            opacity: 0.3;
+        }
+
+        .barre-line {
+            position: absolute;
+            height: 20px;
+            width: 48px;
+            background-color: #C8860A;
+            border-radius: 4px;
+            left: 1px;
+            transform: translateY(50%);
+            top: 15px;
+        }
+
+        .string-labels {
+            display: flex;
+            flex-direction: column;
+            padding: 5px 0;
+            width: 30px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #8a8a8a;
+        }
+
+        .string-label {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .fretboard-visualiser {
+            background-color: #1a1a1a;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            border: 1px solid #333;
+        }
+
+        .fretboard-container {
+            position: relative;
+            height: 120px;
+            display: flex;
+            align-items: center;
+        }
+
+        .fret-markers {
+            display: flex;
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 100%;
+            align-items: center;
+        }
+
+        .fret-marker {
+            flex: 1;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            color: #8a8a8a;
+            position: relative;
+        }
+
+        .strings-container {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            height: 100%;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .string {
+            position: relative;
+            height: 20px;
+            flex: 1;
+            display: flex;
+            align-items: center;
+        }
+
+        .string-line {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background-color: #8a8a8a;
+        }
+
+        .fret-position {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .root-note {
+            background-color: #C8860A;
+            width: 14px;
+            height: 14px;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 0 4px rgba(200, 134, 10, 0.5);
+        }
+
+        .scale-tone {
+            background-color: #ffffff;
+            border-radius: 50%;
+            width: 8px;
+            height: 8px;
+            transform: translate(-50%, -50%);
+        }
+
+        .string-labels {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            padding-left: 5px;
+            padding-top: 5px;
+        }
+
+        .string-label {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            color: #8a8a8a;
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script src="dist/index.js"></script>
+</body>
+</html>

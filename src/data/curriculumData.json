@@ -1,0 +1,1212 @@
+{
+  "curriculum": [
+    {
+      "id": "fretboard-basics",
+      "title": "Fretboard Basics",
+      "subtitle": "Understanding the guitar neck and basic notation",
+      "category": "foundations",
+      "estimatedMinutes": 30,
+      "theory": "Mastering the fretboard forms the foundation of guitar playing. Understanding string names, fret positions, and tab notation allows you to navigate the neck with confidence and read musical notation quickly.",
+      "lessons": [
+        {
+          "id": "fretboard-basics-strings",
+          "title": "String Names",
+          "content": "The electric guitar has six strings, tuned from low to high as EADGBE. Each string corresponds to a specific pitch, and knowing their names is crucial for reading tablature and understanding chord shapes.",
+          "tabs": [
+            "e|---0---",
+            "B|---0---",
+            "G|---0---",
+            "D|---0---",
+            "A|---0---",
+            "E|---0---"
+          ],
+          "tips": [
+            "Remember the order with 'Eat A Big Gulp of Beer'",
+            "Use a tuner to verify tuning"
+          ],
+          "practiceInstructions": "Practice identifying each string by name on your guitar. Start by playing each open string while naming it aloud."
+        },
+        {
+          "id": "fretboard-basics-frets",
+          "title": "Fret Numbering",
+          "content": "Frets are numbered from the nut (0) to the bridge. Each fret represents a semitone interval. The first fret is a half-step higher than the open string, the second is a whole step, and so on. This pattern continues all the way up the neck.",
+          "tabs": [
+            "e|---0---",
+            "B|---1---",
+            "G|---2---",
+            "D|---3---",
+            "A|---4---",
+            "E|---5---"
+          ],
+          "tips": [
+            "The interval between frets is consistent on all strings",
+            "Use a guitar tuner to verify your pitch accuracy"
+          ],
+          "practiceInstructions": "Play a note on each string at fret 5. Practice identifying the interval above the open string pitch."
+        },
+        {
+          "id": "fretboard-basics-tab",
+          "title": "Reading Tab Notation",
+          "content": "Tablature (tab) shows which string to play and at which fret. The six horizontal lines represent the strings, with fret numbers on the vertical lines. Reading tab is essential for learning most guitar music.",
+          "tabs": [
+            "e|---0---",
+            "B|---2---",
+            "G|---2---",
+            "D|---0---",
+            "A|---------",
+            "E|---------"
+          ],
+          "tips": [
+            "Read from top to bottom (from high to low)",
+            "Each fret position is one semitone interval"
+          ],
+          "practiceInstructions": "Using a diagram, identify what notes are being played in each tab example."
+        },
+        {
+          "id": "fretboard-basics-open-notes",
+          "title": "Open String Notes",
+          "content": "Each open string has a specific note name. The open E string is the lowest note on the guitar. The open A string is the next highest note. Understanding the open string notes helps in creating and identifying chord shapes.",
+          "tabs": [
+            "e|---0---",
+            "B|---0---",
+            "G|---0---",
+            "D|---0---",
+            "A|---0---",
+            "E|---0---"
+          ],
+          "tips": [
+            "Memorize the open string notes (E,A,D,G,B,E)",
+            "Open string notes are important for scales and chord shapes"
+          ],
+          "practiceInstructions": "Identify the open note for each string in succession. Play each note on a single string."
+        }
+      ]
+    },
+    {
+      "id": "major-scale",
+      "title": "Major Scale",
+      "subtitle": "Learn to navigate the major scale across the neck",
+      "category": "scales",
+      "estimatedMinutes": 45,
+      "theory": "The major scale is the foundation of Western music. Its interval pattern (W-W-H-W-W-W-H) creates a bright and happy sound that forms the basis for melodies, chord progressions, and improvisation.",
+      "lessons": [
+        {
+          "id": "major-scale-position-1",
+          "title": "Position 1",
+          "content": "Position 1 of the A major scale starts at fret 5 of the 6th string (low E). This is the root position shape for the A major scale, starting from a low register and ascending to a higher octave.",
+          "tabs": [
+            "e|---5---",
+            "B|---7---",
+            "G|---6---",
+            "D|---5---",
+            "A|---5---",
+            "E|---5---"
+          ],
+          "tips": [
+            "The root note is fret 5 on the 6th string (E)",
+            "Keep fingers close to the fretboard for smooth transitions"
+          ],
+          "practiceInstructions": "Practice the A major scale position 1 using a metronome. Strum slowly at first and gradually increase tempo."
+        },
+        {
+          "id": "major-scale-position-2",
+          "title": "Position 2",
+          "content": "Position 2 shifts the A major pattern up one fret position, using the CAGED C shape. This shape is played starting on the 5th string (A) at fret 5, creating a different tonal flavor while maintaining the same intervallic structure.",
+          "tabs": [
+            "e|-------",
+            "B|---5---",
+            "G|---6---",
+            "D|---7---",
+            "A|---5---",
+            "E|---5---"
+          ],
+          "tips": [
+            "This position is a CAGED C shape",
+            "The root note is 5 on 5th string (A)"
+          ],
+          "practiceInstructions": "Practice shifting from position 1 to 2 smoothly, using your left hand to maintain clarity of individual notes."
+        },
+        {
+          "id": "major-scale-position-3",
+          "title": "Position 3",
+          "content": "Position 3 of the A major scale uses the CAGED A shape. This position starts from the 4th string (D) at fret 7. The pattern shifts and maintains the major scale structure but sounds different due to harmonic variation.",
+          "tabs": [
+            "e|-------",
+            "B|-------",
+            "G|---7---",
+            "D|---7---",
+            "A|---5---",
+            "E|---5---"
+          ],
+          "tips": [
+            "This position is a CAGED A shape",
+            "The root note is 5 on 4th string (D)"
+          ],
+          "practiceInstructions": "Navigate between positions 2 and 3, emphasizing the different tonal characteristics of each position."
+        },
+        {
+          "id": "major-scale-position-4",
+          "title": "Position 4",
+          "content": "Position 4 uses the CAGED G shape, beginning on the 3rd string (G) at fret 10. Each position maintains the major scale pattern but with varying tonal colors due to the different string resonances.",
+          "tabs": [
+            "e|-------",
+            "B|-------",
+            "G|---10--",
+            "D|---10--",
+            "A|---7---",
+            "E|---8---"
+          ],
+          "tips": [
+            "This position is a CAGED G shape",
+            "The root note is 7 on 3rd string (G)"
+          ],
+          "practiceInstructions": "Practice transitioning from position 3 to 4, paying attention to the tonal shifts produced by each position."
+        },
+        {
+          "id": "major-scale-position-5",
+          "title": "Position 5",
+          "content": "Position 5 uses the CAGED E shape, beginning on the 2nd string (B) at fret 12. This shape provides a bright and open tonal quality, making it ideal for leading into the next octave or descending patterns.",
+          "tabs": [
+            "e|---12--",
+            "B|---12--",
+            "G|---10--",
+            "D|---10--",
+            "A|---7---",
+            "E|---8---"
+          ],
+          "tips": [
+            "This position is a CAGED E shape",
+            "The root note is 7 on 2nd string (B)"
+          ],
+          "practiceInstructions": "Execute the A major scale in position 5 at the 12th fret, using it to transition into higher octave sounds."
+        },
+        {
+          "id": "major-scale-positions-full",
+          "title": "Connecting All Positions",
+          "content": "Understanding how to connect all five positions of the major scale is crucial for seamless navigation across the entire neck. This allows you to explore the full spectrum of the guitar neck and find the most comfortable position for any passage.",
+          "tabs": [
+            "e|---5---",
+            "B|---7---",
+            "G|---6---",
+            "D|---5---",
+            "A|---5---",
+            "E|---5---",
+            "e|-------",
+            "B|---5---",
+            "G|---6---",
+            "D|---7---",
+            "A|---5---",
+            "E|---5---",
+            "e|-------",
+            "B|-------",
+            "G|---7---",
+            "D|---7---",
+            "A|---5---",
+            "E|---5---",
+            "e|-------",
+            "B|-------",
+            "G|---10--",
+            "D|---10--",
+            "A|---7---",
+            "E|---8---",
+            "e|---12--",
+            "B|---12--",
+            "G|---10--",
+            "D|---10--",
+            "A|---7---",
+            "E|---8---"
+          ],
+          "tips": [
+            "Practice transitions between positions",
+            "Focus on maintaining consistent rhythmic phrasing throughout"
+          ],
+          "practiceInstructions": "Execute the A major scale through all five positions, ensuring fluid transitions between each shape."
+        }
+      ]
+    },
+    {
+      "id": "minor-pentatonic",
+      "title": "Minor Pentatonic Scale",
+      "subtitle": "The cornerstone of rock and blues improvisation",
+      "category": "scales",
+      "estimatedMinutes": 40,
+      "theory": "The minor pentatonic scale is one of the most important scales for rock and blues improvisation. It consists of five notes derived from the natural minor scale, making it versatile and easy to use in any key for creating melodic expressions.",
+      "lessons": [
+        {
+          "id": "minor-pentatonic-position-1",
+          "title": "Position 1",
+          "content": "Position 1 of the A minor pentatonic scale starts at fret 5 of the 6th string (low E). This is the root position for the minor pentatonic, offering a deep and powerful tonal base for improvisation.",
+          "tabs": [
+            "e|---5---",
+            "B|---5---",
+            "G|---7---",
+            "D|---7---",
+            "A|---5---",
+            "E|---5---"
+          ],
+          "tips": [
+            "Focus on the root note (5 on 6th string)",
+            "Practice the scale with a metronome to increase tempo gradually"
+          ],
+          "practiceInstructions": "Play the A minor pentatonic scale in position 1 slowly at first. Gradually increase the tempo while maintaining clear articulation."
+        },
+        {
+          "id": "minor-pentatonic-position-2",
+          "title": "Position 2",
+          "content": "Position 2 of the A minor pentatonic scale begins at fret 7 on the 5th string (A). The note at the 5th fret on the 5th string is the root note of this position. It creates a more open and spacious tonal character which is ideal for building melodic phrases.",
+          "tabs": [
+            "e|-------",
+            "B|---7---",
+            "G|---7---",
+            "D|---5---",
+            "A|---5---",
+            "E|---5---"
+          ],
+          "tips": [
+            "This position starts on note 7 on 5th string (A)",
+            "Notice the tonal shift from position 1 to 2"
+          ],
+          "practiceInstructions": "Play the A minor pentatonic scale in position 2, focusing on connecting the notes smoothly without abrupt transitions."
+        },
+        {
+          "id": "minor-pentatonic-position-3",
+          "title": "Position 3",
+          "content": "Position 3 begins at the 4th string (D) at fret 7. This position shifts the pattern to a resonant tonal quality that works well for both ascending and descending motifs in blues improvisation.",
+          "tabs": [
+            "e|-------",
+            "B|-------",
+            "G|---7---",
+            "D|---7---",
+            "A|---5---",
+            "E|---5---"
+          ],
+          "tips": [
+            "Begin this position on note 7 on 4th string (D)",
+            "This position provides a good transition into other shapes"
+          ],
+          "practiceInstructions": "Practice moving between positions 2 and 3, ensuring clear tonal transitions between different areas of the neck."
+        },
+        {
+          "id": "minor-pentatonic-position-4",
+          "title": "Position 4",
+          "content": "Position 4 starts at the 3rd string (G) at fret 10. This position introduces higher harmonic resonances making it ideal for ascending passages and climactic melodic segments in improvisations.",
+          "tabs": [
+            "e|-------",
+            "B|-------",
+            "G|---10--",
+            "D|---10--",
+            "A|---7---",
+            "E|---7---"
+          ],
+          "tips": [
+            "This position starts on note 10 on 3rd string (G)",
+            "Listen for the unique tonal quality of this position"
+          ],
+          "practiceInstructions": "Execute the A minor pentatonic scale in position 4, emphasizing the higher tonal range for musical expression."
+        },
+        {
+          "id": "minor-pentatonic-position-5",
+          "title": "Position 5",
+          "content": "Position 5 begins on the 2nd string (B) at fret 12. It provides a bright harmonic ending to scale patterns and makes for an effective point of departure to explore other keys and scales.",
+          "tabs": [
+            "e|---12--",
+            "B|---12--",
+            "G|---10--",
+            "D|---10--",
+            "A|---7---",
+            "E|---7---"
+          ],
+          "tips": [
+            "Begin this position on note 12 on 2nd string (B)",
+            "This position is excellent for ending scale exercises"
+          ],
+          "practiceInstructions": "Play the A minor pentatonic scale in position 5, focusing on a clear ending and harmonic resolution before moving to a new position."
+        },
+        {
+          "id": "minor-pentatonic-blues-note",
+          "title": "Blues Note Addition",
+          "content": "Adding the blues note (flat 5th) to the minor pentatonic scale creates the blues scale. The flat 5th note adds tension and emotional depth to improvisations, making it a crucial element in blues styles such as electric blues and rock.",
+          "tabs": [
+            "e|---5---",
+            "B|---5---",
+            "G|---7---",
+            "D|---7---",
+            "A|---5---",
+            "E|---5---",
+            "e|-------",
+            "B|---7---",
+            "G|---7---",
+            "D|---5---",
+            "A|---5---",
+            "E|---5---"
+          ],
+          "tips": [
+            "The blues note is the flat 5th, which is a semitone below the perfect 5th",
+            "Try incorporating the blues note at the end of phrases for expressive flavor"
+          ],
+          "practiceInstructions": "Practice playing the A minor pentatonic and then add the blues note at the end to create a simple blues flavor."
+        }
+      ]
+    },
+    {
+      "id": "natural-minor",
+      "title": "Natural Minor Scale",
+      "subtitle": "The relative minor concept and harmonic relationships",
+      "category": "scales",
+      "estimatedMinutes": 35,
+      "theory": "The natural minor scale is the foundation of many musical elements. Understanding its relationship with major scales (relative minor) helps in harmonic progressions and chord construction.",
+      "lessons": [
+        {
+          "id": "natural-minor-basics",
+          "title": "Natural Minor Scale Basics",
+          "content": "The natural minor scale follows the interval pattern: Whole step, Half step, Whole step, Whole step, Half step, Whole step. This creates the characteristic melancholic sound of minor keys.",
+          "tabs": [
+            "e|---5---",
+            "B|---7---",
+            "G|---8---",
+            "D|---10--",
+            "A|---12--",
+            "E|---12--"
+          ],
+          "tips": [
+            "Focus on the natural minor pattern",
+            "Practice moving between keys using the relative minor relationship"
+          ],
+          "practiceInstructions": "Play the A natural minor scale and identify how it relates to C major."
+        },
+        {
+          "id": "natural-minor-relative",
+          "title": "Relative Minor Relationship",
+          "content": "The relative minor of a major key shares the same key signature. For example, C major and A minor share the same notes. This relationship is fundamental to understanding chord progressions.",
+          "tabs": [
+            "e|---5---",
+            "B|---7---",
+            "G|---8---",
+            "D|---10--",
+            "A|---12--",
+            "E|---12--"
+          ],
+          "tips": [
+            "Use the relative minor to explore harmonic variations",
+            "Practice key changes using relative minor relationships"
+          ],
+          "practiceInstructions": "Play C major and A minor scales side by side and identify the shared notes."
+        }
+      ]
+    },
+    {
+      "id": "barre-chords-e",
+      "title": "Barre Chords (E Shape)",
+      "subtitle": "Mastering the moveable E shape barre chords",
+      "category": "chords",
+      "estimatedMinutes": 75,
+      "theory": "Barre chords unlock the entire guitar neck by using one finger to press down multiple strings. The E shape moveable barre chord allows you to play all 12 notes of the chromatic scale across the neck while maintaining consistent fingering patterns.",
+      "lessons": [
+        {
+          "id": "barre-chords-e-fret-1",
+          "title": "E Shape at F Major",
+          "content": "Playing F major using the E shape barre chord at fret 1 requires using your index finger to barre across all strings while positioning your remaining fingers to form the chord shape. The root note for this chord is on the 6th string (low E) and is represented by the lowest note.",
+          "tabs": [
+            "e|---1---",
+            "B|---1---",
+            "G|---2---",
+            "D|---3---",
+            "A|---3---",
+            "E|---1---"
+          ],
+          "tips": [
+            "Use your index finger to barre all strings",
+            "The root note is at fret 1 on 6th string"
+          ],
+          "practiceInstructions": "Practice the F major barre chord with a metronome, playing each note clearly."
+        },
+        {
+          "id": "barre-chords-e-fret-2",
+          "title": "E Shape at F#/Gb Major",
+          "content": "The F#/Gb major chord uses the same E shape with your index finger barring at fret 2. This barre chord moves the entire chord shape up one octave, changing the root note to F#/Gb. It's a simple transformation of the E shape pattern.",
+          "tabs": [
+            "e|---2---",
+            "B|---2---",
+            "G|---3---",
+            "D|---4---",
+            "A|---4---",
+            "E|---2---"
+          ],
+          "tips": [
+            "Keep your index finger barre on all strings",
+            "The root note is at fret 2 on 6th string"
+          ],
+          "practiceInstructions": "Practice barre chord transitions to and from F#/Gb with clear articulation."
+        },
+        {
+          "id": "barre-chords-e-fret-3",
+          "title": "E Shape at G Major",
+          "content": "The G major chord in E shape requires placing your index finger at fret 3 and forming the chord pattern from the 6th string to the 4th string. This chord shape maintains the classic E pattern structure while shifting tones to G major.",
+          "tabs": [
+            "e|---3---",
+            "B|---3---",
+            "G|---4---",
+            "D|---5---",
+            "A|---5---",
+            "E|---3---"
+          ],
+          "tips": [
+            "Barre at fret 3 across all strings",
+            "The root note is at fret 3 on 6th string"
+          ],
+          "practiceInstructions": "Play the G major chord using E shape barre technique, focusing on finger articulation."
+        },
+        {
+          "id": "barre-chords-e-fret-4",
+          "title": "E Shape at Ab/G# Major",
+          "content": "The Ab/G# major barre chord at fret 4 utilizes the same E pattern shifted a whole step higher. The root note is now Ab/G#. This chord shows the versatility of moveable barre shapes across the entire musical spectrum.",
+          "tabs": [
+            "e|---4---",
+            "B|---4---",
+            "G|---5---",
+            "D|---6---",
+            "A|---6---",
+            "E|---4---"
+          ],
+          "tips": [
+            "Barre at fret 4 across all strings",
+            "The root note is at fret 4 on 6th string"
+          ],
+          "practiceInstructions": "Practice transitioning to the Ab/G# major barre chord from other E shape chords."
+        },
+        {
+          "id": "barre-chords-e-fret-5",
+          "title": "E Shape at A Major",
+          "content": "At fret 5, the E shape barre chord forms A major. This is a pivotal chord shape since it's in the center of the fretboard. The finger positioning creates a natural transition point between different key areas.",
+          "tabs": [
+            "e|---5---",
+            "B|---5---",
+            "G|---6---",
+            "D|---7---",
+            "A|---7---",
+            "E|---5---"
+          ],
+          "tips": [
+            "Barre at fret 5 across all strings",
+            "The root note is at fret 5 on 6th string"
+          ],
+          "practiceInstructions": "Play A major barre chord, focusing on clarity of each note."
+        },
+        {
+          "id": "barre-chords-e-fret-6",
+          "title": "E Shape at Bb/A# Major",
+          "content": "The Bb/A# major barre chord at fret 6 places the chord in a more intermediate tonal range. It offers a balanced transition point for navigating the neck while retaining familiar E shape patterns.",
+          "tabs": [
+            "e|---6---",
+            "B|---6---",
+            "G|---7---",
+            "D|---8---",
+            "A|---8---",
+            "E|---6---"
+          ],
+          "tips": [
+            "Barre at fret 6 across all strings",
+            "The root note is at fret 6 on 6th string"
+          ],
+          "practiceInstructions": "Practice Bb/A# major barre chord in E shape, focusing on the smooth transition to the next position."
+        },
+        {
+          "id": "barre-chords-e-fret-7",
+          "title": "E Shape at B Major",
+          "content": "The B major chord in E shape occurs at fret 7. Though less common, it provides a full and powerful sound that's useful in some song styles. The positioning creates a natural harmonic resonance.",
+          "tabs": [
+            "e|---7---",
+            "B|---7---",
+            "G|---8---",
+            "D|---9---",
+            "A|---9---",
+            "E|---7---"
+          ],
+          "tips": [
+            "Barre at fret 7 across all strings",
+            "The root note is at fret 7 on 6th string"
+          ],
+          "practiceInstructions": "Play the B major barre chord using E shape, focusing on even string articulation."
+        },
+        {
+          "id": "barre-chords-e-fret-8",
+          "title": "E Shape at C Major",
+          "content": "At fret 8, the E shape barre chord forms C major. In this position, the chord begins a more advanced exploration of the higher range of the neck. It's essential for accessing more difficult tonal regions.",
+          "tabs": [
+            "e|---8---",
+            "B|---8---",
+            "G|---9---",
+            "D|---10--",
+            "A|---10--",
+            "E|---8---"
+          ],
+          "tips": [
+            "Barre at fret 8 across all strings",
+            "The root note is at fret 8 on 6th string"
+          ],
+          "practiceInstructions": "Practice C major barre chord at fret 8, focusing on evenness across strings."
+        },
+        {
+          "id": "barre-chords-e-fret-9",
+          "title": "E Shape at Db/C# Major",
+          "content": "The Db/C# major barre chord at fret 9 shifts the E shape to a different tonal register. The chord produces a clear and resonant sound in the mid-register of the guitar.",
+          "tabs": [
+            "e|---9---",
+            "B|---9---",
+            "G|---10--",
+            "D|---11--",
+            "A|---11--",
+            "E|---9---"
+          ],
+          "tips": [
+            "Barre at fret 9 across all strings",
+            "The root note is at fret 9 on 6th string"
+          ],
+          "practiceInstructions": "Play Db/C# major barre chord, focusing on clarity of each note."
+        },
+        {
+          "id": "barre-chords-e-fret-10",
+          "title": "E Shape at D Major",
+          "content": "At fret 10, the E shape barre chord creates D major. This chord shape offers a balanced and resonant tone with a wide dynamic range. The barre shape makes it easy to shift between keys.",
+          "tabs": [
+            "e|---10--",
+            "B|---10--",
+            "G|---11--",
+            "D|---12--",
+            "A|---12--",
+            "E|---10--"
+          ],
+          "tips": [
+            "Barre at fret 10 across all strings",
+            "The root note is at fret 10 on 6th string"
+          ],
+          "practiceInstructions": "Practice D major barre chord, paying attention to consistent tone and rhythm."
+        },
+        {
+          "id": "barre-chords-e-fret-11",
+          "title": "E Shape at Eb/D# Major",
+          "content": "The Eb/D# major barre chord at fret 11 brings you closer to the pinnacle of the neck. The tonal character is clear and resonant, making it ideal for expressive musical statements.",
+          "tabs": [
+            "e|---11--",
+            "B|---11--",
+            "G|---12--",
+            "D|---13--",
+            "A|---13--",
+            "E|---11--"
+          ],
+          "tips": [
+            "Barre at fret 11 across all strings",
+            "The root note is at fret 11 on 6th string"
+          ],
+          "practiceInstructions": "Practice the Eb/D# major barre chord, focusing on tonal clarity and smooth transitions."
+        },
+        {
+          "id": "barre-chords-e-fret-12",
+          "title": "E Shape at E Major (Octave)",
+          "content": "At fret 12, the E shape barre chord forms the E major octave. This is a powerful chord shape for finalizing musical phrases or transitioning to the next octave. The sound is clear and resonant.",
+          "tabs": [
+            "e|---12--",
+            "B|---12--",
+            "G|---13--",
+            "D|---14--",
+            "A|---14--",
+            "E|---12--"
+          ],
+          "tips": [
+            "Barre at fret 12 across all strings",
+            "The root note is at fret 12 on 6th string"
+          ],
+          "practiceInstructions": "Play the E major octave barre chord, focusing on a harmonious resonance."
+        }
+      ]
+    },
+    {
+      "id": "barre-chords-a",
+      "title": "Barre Chords (A Shape)",
+      "subtitle": "Explore and play moveable A shape barre chords",
+      "category": "chords",
+      "estimatedMinutes": 75,
+      "theory": "A shape barre chords allow you to play chords with the same fingering pattern, shifting the entire shape up or down the neck, resulting in a different root note. This provides a practical way to play any chord in sequence.",
+      "lessons": [
+        {
+          "id": "barre-chords-a-fret-1",
+          "title": "A Shape at Bb Major",
+          "content": "The Bb major chord in A shape at fret 1 uses the same positioning as the E shape but with the root note on the 5th string. This chord requires precise finger placement to maintain clarity.",
+          "tabs": [
+            "e|---------",
+            "B|---1---",
+            "G|---2---",
+            "D|---2---",
+            "A|---1---",
+            "E|---1---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 1 on 5th string"
+          ],
+          "practiceInstructions": "Play Bb major barre chord in A shape, focusing on consistent chord voicing."
+        },
+        {
+          "id": "barre-chords-a-fret-2",
+          "title": "A Shape at B Major",
+          "content": "At fret 2, the A shape barre chord produces the B major chord. The finger positioning allows for a clear and resonant tonal expression.",
+          "tabs": [
+            "e|---------",
+            "B|---2---",
+            "G|---3---",
+            "D|---3---",
+            "A|---2---",
+            "E|---2---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 2 on 5th string"
+          ],
+          "practiceInstructions": "Practice B major A shape barre chord, focusing on evenness across strings."
+        },
+        {
+          "id": "barre-chords-a-fret-3",
+          "title": "A Shape at C Major",
+          "content": "The C major barre chord in A shape begins at fret 3. The chord shape is less common in this position but offers a unique tonal character.",
+          "tabs": [
+            "e|---------",
+            "B|---3---",
+            "G|---4---",
+            "D|---4---",
+            "A|---3---",
+            "E|---3---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 3 on 5th string"
+          ],
+          "practiceInstructions": "Play C major A shape barre chord, paying attention to smooth transitions from other chords."
+        },
+        {
+          "id": "barre-chords-a-fret-4",
+          "title": "A Shape at Db/C# Major",
+          "content": "The Db/C# major chord in A shape at fret 4 uses a familiar barre finger positioning. This chord shape creates a strong harmonic base.",
+          "tabs": [
+            "e|---------",
+            "B|---4---",
+            "G|---5---",
+            "D|---5---",
+            "A|---4---",
+            "E|---4---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 4 on 5th string"
+          ],
+          "practiceInstructions": "Practice the Db/C# major A shape barre chord, focusing on clear articulation."
+        },
+        {
+          "id": "barre-chords-a-fret-5",
+          "title": "A Shape at D Major",
+          "content": "At fret 5, the D major chord uses the A shape. This provides a balanced tonal range with good resonance and clarity.",
+          "tabs": [
+            "e|---------",
+            "B|---5---",
+            "G|---6---",
+            "D|---6---",
+            "A|---5---",
+            "E|---5---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 5 on 5th string"
+          ],
+          "practiceInstructions": "Execute D major A shape barre chord, emphasizing tonal clarity and rhythm."
+        },
+        {
+          "id": "barre-chords-a-fret-6",
+          "title": "A Shape at Eb/D# Major",
+          "content": "The Eb/D# major A shape barre chord at fret 6 offers a rich tonal character. This chord position is commonly used for musical expression.",
+          "tabs": [
+            "e|---------",
+            "B|---6---",
+            "G|---7---",
+            "D|---7---",
+            "A|---6---",
+            "E|---6---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 6 on 5th string"
+          ],
+          "practiceInstructions": "Practice the Eb/D# major A shape barre chord, maintaining consistent rhythm."
+        },
+        {
+          "id": "barre-chords-a-fret-7",
+          "title": "A Shape at E Major",
+          "content": "The E major chord in A shape begins at fret 7. This barre chord produces a strong and resonant tonal quality.",
+          "tabs": [
+            "e|---------",
+            "B|---7---",
+            "G|---8---",
+            "D|---8---",
+            "A|---7---",
+            "E|---7---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 7 on 5th string"
+          ],
+          "practiceInstructions": "Play the E major A shape barre chord, focusing on full tonal expression."
+        },
+        {
+          "id": "barre-chords-a-fret-8",
+          "title": "A Shape at F Major",
+          "content": "At fret 8, the F major A shape barre chord brings the entire scale to an accessible position. The chord shape produces a strong and clear tone.",
+          "tabs": [
+            "e|---------",
+            "B|---8---",
+            "G|---9---",
+            "D|---9---",
+            "A|---8---",
+            "E|---8---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 8 on 5th string"
+          ],
+          "practiceInstructions": "Practice F major barre chord in A shape, focusing on resonance across strings."
+        },
+        {
+          "id": "barre-chords-a-fret-9",
+          "title": "A Shape at F#/Gb Major",
+          "content": "The F#/Gb major A shape barre chord at fret 9 shows another practical application of the A shape barre technique. It creates a distinct but harmonically useful sound.",
+          "tabs": [
+            "e|---------",
+            "B|---9---",
+            "G|---10--",
+            "D|---10--",
+            "A|---9---",
+            "E|---9---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 9 on 5th string"
+          ],
+          "practiceInstructions": "Play F#/Gb major A shape barre chord, paying attention to evenness of sound."
+        },
+        {
+          "id": "barre-chords-a-fret-10",
+          "title": "A Shape at G Major",
+          "content": "At fret 10, the G major A shape barre chord offers another accessible tonal range. This position is good for building chord transitions and maintaining rhythm.",
+          "tabs": [
+            "e|---------",
+            "B|---10--",
+            "G|---11--",
+            "D|---11--",
+            "A|---10--",
+            "E|---10---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 10 on 5th string"
+          ],
+          "practiceInstructions": "Execute G major A shape barre chord, focusing on clarity and rhythm."
+        },
+        {
+          "id": "barre-chords-a-fret-11",
+          "title": "A Shape at Ab/G# Major",
+          "content": "The Ab/G# major A shape barre chord at fret 11 brings the chord to a higher tonal register. The chord shape creates a clear sound with strong articulation.",
+          "tabs": [
+            "e|---------",
+            "B|---11--",
+            "G|---12--",
+            "D|---12--",
+            "A|---11--",
+            "E|---11--"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 11 on 5th string"
+          ],
+          "practiceInstructions": "Play Ab/G# major A shape barre chord, focusing on tonal balance across strings."
+        },
+        {
+          "id": "barre-chords-a-fret-12",
+          "title": "A Shape at A Major",
+          "content": "The final position of the A shape barre chord at fret 12 produces A major. This is an octave shift and provides a complete tonal resolution.",
+          "tabs": [
+            "e|---------",
+            "B|---12--",
+            "G|---13--",
+            "D|---13--",
+            "A|---12--",
+            "E|---12--"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 12 on 5th string"
+          ],
+          "practiceInstructions": "Practice A major A shape barre chord, emphasizing a satisfying tonal closure."
+        }
+      ]
+    },
+    {
+      "id": "minor-barre-e",
+      "title": "Minor Barre Chords (E Shape)",
+      "subtitle": "Master E shape minor barre chords from Fm to Em",
+      "category": "chords",
+      "estimatedMinutes": 75,
+      "theory": "Minor barre chords in E shape offer a consistent pattern across the neck while shifting tonal characteristics. This pattern allows for fluid navigation and provides multiple ways to access every minor chord.",
+      "lessons": [
+        {
+          "id": "minor-barre-e-fret-1",
+          "title": "Fm at E Shape",
+          "content": "The Fm chord in E shape at fret 1 uses a familiar barre technique. This chord is commonly used in pop and rock pieces for its clean and accessible sound.",
+          "tabs": [
+            "e|---1---",
+            "B|---1---",
+            "G|---2---",
+            "D|---3---",
+            "A|---3---",
+            "E|---1---"
+          ],
+          "tips": [
+            "Barre at fret 1 across all strings",
+            "The root note is at fret 1 on 6th string"
+          ],
+          "practiceInstructions": "Play Fm barre chord using E shape, focusing on smooth transitions to other chords."
+        },
+        {
+          "id": "minor-barre-e-fret-2",
+          "title": "F#/Gbm at E Shape",
+          "content": "The F#/Gb minor chord in E shape at fret 2 utilizes an easy-to-press barre pattern. The chord is versatile and commonly used in many musical genres.",
+          "tabs": [
+            "e|---2---",
+            "B|---2---",
+            "G|---3---",
+            "D|---4---",
+            "A|---4---",
+            "E|---2---"
+          ],
+          "tips": [
+            "Barre at fret 2 across all strings",
+            "The root note is at fret 2 on 6th string"
+          ],
+          "practiceInstructions": "Practice F#/Gbm barre chord in E shape, focusing on clean articulation."
+        },
+        {
+          "id": "minor-barre-e-fret-3",
+          "title": "Gm at E Shape",
+          "content": "At fret 3, the Gm chord uses the same E shape but begins from a different tonal region. The chord shape provides a strong and resonant minor tonality.",
+          "tabs": [
+            "e|---3---",
+            "B|---3---",
+            "G|---4---",
+            "D|---5---",
+            "A|---5---",
+            "E|---3---"
+          ],
+          "tips": [
+            "Barre at fret 3 across all strings",
+            "The root note is at fret 3 on 6th string"
+          ],
+          "practiceInstructions": "Play Gm barre chord using E shape, paying attention to harmonic clarity."
+        },
+        {
+          "id": "minor-barre-e-fret-4",
+          "title": "Ab/G#m at E Shape",
+          "content": "The Ab/G#m chord in E shape at fret 4 brings a unique tonal character through its shifting position. This chord is often used for added harmonic coloration.",
+          "tabs": [
+            "e|---4---",
+            "B|---4---",
+            "G|---5---",
+            "D|---6---",
+            "A|---6---",
+            "E|---4---"
+          ],
+          "tips": [
+            "Barre at fret 4 across all strings",
+            "The root note is at fret 4 on 6th string"
+          ],
+          "practiceInstructions": "Execute Ab/G#m barre chord in E shape, emphasizing clear articulation."
+        },
+        {
+          "id": "minor-barre-e-fret-5",
+          "title": "Am at E Shape",
+          "content": "The Am chord in E shape at fret 5 is a standard chord position. It's essential for basic harmony and provides a familiar foundation for musical expression.",
+          "tabs": [
+            "e|---5---",
+            "B|---5---",
+            "G|---6---",
+            "D|---7---",
+            "A|---7---",
+            "E|---5---"
+          ],
+          "tips": [
+            "Barre at fret 5 across all strings",
+            "The root note is at fret 5 on 6th string"
+          ],
+          "practiceInstructions": "Play Am barre chord in E shape, focusing on resonant chord voicing."
+        },
+        {
+          "id": "minor-barre-e-fret-6",
+          "title": "Bb/A#m at E Shape",
+          "content": "The Bb/A#m chord in E shape at fret 6 provides a balanced tonal quality. The chord is useful for accessing the mid-register with easy accessibility.",
+          "tabs": [
+            "e|---6---",
+            "B|---6---",
+            "G|---7---",
+            "D|---8---",
+            "A|---8---",
+            "E|---6---"
+          ],
+          "tips": [
+            "Barre at fret 6 across all strings",
+            "The root note is at fret 6 on 6th string"
+          ],
+          "practiceInstructions": "Execute Bb/A#m barre chord in E shape, focusing on even sound."
+        },
+        {
+          "id": "minor-barre-e-fret-7",
+          "title": "Bm at E Shape",
+          "content": "The Bm chord in E shape at fret 7 offers a bright tonal character. The position allows for expressive musical articulation.",
+          "tabs": [
+            "e|---7---",
+            "B|---7---",
+            "G|---8---",
+            "D|---9---",
+            "A|---9---",
+            "E|---7---"
+          ],
+          "tips": [
+            "Barre at fret 7 across all strings",
+            "The root note is at fret 7 on 6th string"
+          ],
+          "practiceInstructions": "Play Bm barre chord in E shape, focusing on musical expression."
+        },
+        {
+          "id": "minor-barre-e-fret-8",
+          "title": "Cm at E Shape",
+          "content": "At fret 8, the Cm chord uses the same E shape pattern. It provides access to a lower tonal range with strong harmonic resonance.",
+          "tabs": [
+            "e|---8---",
+            "B|---8---",
+            "G|---9---",
+            "D|---10--",
+            "A|---10--",
+            "E|---8---"
+          ],
+          "tips": [
+            "Barre at fret 8 across all strings",
+            "The root note is at fret 8 on 6th string"
+          ],
+          "practiceInstructions": "Execute Cm barre chord in E shape, focusing on clarity of sound."
+        },
+        {
+          "id": "minor-barre-e-fret-9",
+          "title": "Db/C#m at E Shape",
+          "content": "The Db/C#m chord in E shape at fret 9 utilizes a familiar barre technique. This chord offers a useful sound for musical expression.",
+          "tabs": [
+            "e|---9---",
+            "B|---9---",
+            "G|---10--",
+            "D|---11--",
+            "A|---11--",
+            "E|---9---"
+          ],
+          "tips": [
+            "Barre at fret 9 across all strings",
+            "The root note is at fret 9 on 6th string"
+          ],
+          "practiceInstructions": "Practice Db/C#m barre chord in E shape, focusing on evenness of voicing."
+        },
+        {
+          "id": "minor-barre-e-fret-10",
+          "title": "Dm at E Shape",
+          "content": "The Dm chord in E shape at fret 10 delivers clear and responsive tonality. This chord shape is common in many musical styles.",
+          "tabs": [
+            "e|---10--",
+            "B|---10--",
+            "G|---11--",
+            "D|---12--",
+            "A|---12--",
+            "E|---10--"
+          ],
+          "tips": [
+            "Barre at fret 10 across all strings",
+            "The root note is at fret 10 on 6th string"
+          ],
+          "practiceInstructions": "Play Dm barre chord using E shape, focusing on harmonic clarity."
+        },
+        {
+          "id": "minor-barre-e-fret-11",
+          "title": "Eb/D#m at E Shape",
+          "content": "The Eb/D#m chord in E shape at fret 11 brings a distinct tonal color. It's useful for adding emotional depth to musical phrases.",
+          "tabs": [
+            "e|---11--",
+            "B|---11--",
+            "G|---12--",
+            "D|---13--",
+            "A|---13--",
+            "E|---11--"
+          ],
+          "tips": [
+            "Barre at fret 11 across all strings",
+            "The root note is at fret 11 on 6th string"
+          ],
+          "practiceInstructions": "Execute Eb/D#m barre chord in E shape, focusing on expressive phrasing."
+        },
+        {
+          "id": "minor-barre-e-fret-12",
+          "title": "Em at E Shape",
+          "content": "The final chord of the E shape minor series at fret 12 produces Em. This chord shape creates a full and resolved tonal finish.",
+          "tabs": [
+            "e|---12--",
+            "B|---12--",
+            "G|---13--",
+            "D|---14--",
+            "A|---14--",
+            "E|---12--"
+          ],
+          "tips": [
+            "Barre at fret 12 across all strings",
+            "The root note is at fret 12 on 6th string"
+          ],
+          "practiceInstructions": "Play Em barre chord in E shape, emphasizing a complete musical resolution."
+        }
+      ]
+    },
+    {
+      "id": "minor-barre-a",
+      "title": "Minor Barre Chords (A Shape)",
+      "subtitle": "Explore A shape minor barre chords from Bbm to Am",
+      "category": "chords",
+      "estimatedMinutes": 75,
+      "theory": "Minor barre chords in A shape provide consistent finger positioning while allowing for tonal variation through changes in position. These chords can be navigated easily across the neck using one of the most versatile barre techniques.",
+      "lessons": [
+        {
+          "id": "minor-barre-a-fret-1",
+          "title": "Bbm at A Shape",
+          "content": "The Bbm chord in A shape at fret 1 utilizes the barre technique to achieve a clean minor tonality. This chord is essential in many contemporary styles.",
+          "tabs": [
+            "e|---------",
+            "B|---1---",
+            "G|---2---",
+            "D|---2---",
+            "A|---1---",
+            "E|---1---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 1 on 5th string"
+          ],
+          "practiceInstructions": "Play Bbm barre chord using A shape, focusing on clear articulation."
+        },
+        {
+          "id": "minor-barre-a-fret-2",
+          "title": "Bm at A Shape",
+          "content": "The Bm chord in A shape at fret 2 uses a familiar barre pattern. This chord creates a bright and clear tonal expression.",
+          "tabs": [
+            "e|---------",
+            "B|---2---",
+            "G|---3---",
+            "D|---3---",
+            "A|---2---",
+            "E|---2---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 2 on 5th string"
+          ],
+          "practiceInstructions": "Execute Bm barre chord in A shape, focusing on resonance and clarity."
+        },
+        {
+          "id": "minor-barre-a-fret-3",
+          "title": "Cm at A Shape",
+          "content": "The Cm chord in A shape at fret 3 offers access to a different tonal register. The chord pattern provides a versatile base for musical exploration.",
+          "tabs": [
+            "e|---------",
+            "B|---3---",
+            "G|---4---",
+            "D|---4---",
+            "A|---3---",
+            "E|---3---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 3 on 5th string"
+          ],
+          "practiceInstructions": "Play Cm barre chord in A shape, focusing on consistent tone across strings."
+        },
+        {
+          "id": "minor-barre-a-fret-4",
+          "title": "Db/C#m at A Shape",
+          "content": "The Db/C#m chord in A shape at fret 4 provides a distinct tonal character, useful for adding harmonic interest. It's a common chord in several song genres.",
+          "tabs": [
+            "e|---------",
+            "B|---4---",
+            "G|---5---",
+            "D|---5---",
+            "A|---4---",
+            "E|---4---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 4 on 5th string"
+          ],
+          "practiceInstructions": "Execute Db/C#m barre chord in A shape, focusing on even voicing."
+        },
+        {
+          "id": "minor-barre-a-fret-5",
+          "title": "Dm at A Shape",
+          "content": "The Dm chord in A shape at fret 5 presents a balanced harmonic character. This chord is foundational in pop and rock musical styles.",
+          "tabs": [
+            "e|---------",
+            "B|---5---",
+            "G|---6---",
+            "D|---6---",
+            "A|---5---",
+            "E|---5---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 5 on 5th string"
+          ],
+          "practiceInstructions": "Play Dm barre chord in A shape, focusing on smooth transitions between chords."
+        },
+        {
+          "id": "minor-barre-a-fret-6",
+          "title": "Eb/D#m at A Shape",
+          "content": "The Eb/D#m chord in A shape at fret 6 allows for access to higher tonal regions with a clean and consonant sound. It creates a pleasing harmonic interval.",
+          "tabs": [
+            "e|---------",
+            "B|---6---",
+            "G|---7---",
+            "D|---7---",
+            "A|---6---",
+            "E|---6---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 6 on 5th string"
+          ],
+          "practiceInstructions": "Execute Eb/D#m barre chord in A shape, focusing on clear tone and rhythm."
+        },
+        {
+          "id": "minor-barre-a-fret-7",
+          "title": "Em at A Shape",
+          "content": "The Em chord in A shape at fret 7 offers a clear and resonant tonal character. This chord is foundational in many musical genres.",
+          "tabs": [
+            "e|---------",
+            "B|---7---",
+            "G|---8---",
+            "D|---8---",
+            "A|---7---",
+            "E|---7---"
+          ],
+          "tips": [
+            "Barre across 5th and 6th strings",
+            "The root note is at fret 7 on 5th string"
+          ],
+          "practiceInstructions": "Play Em barre chord in A shape, focusing on a complete resolution and tonal clarity."
+        }
+      ]
+    }
+  ]
+}

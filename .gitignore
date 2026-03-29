@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Paid / personal source materials — do not commit
+source-materials/
+Гитара/
+
+# GTP tabs not used in the curriculum
+public/tabs/GTP Rock.Punk.Alternative/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Env
+.env
+.env.local
