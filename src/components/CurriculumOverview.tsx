@@ -1,10 +1,11 @@
 import React from 'react';
 import { Module, StageDefinition } from '../types';
-import { useProgress } from '../hooks/useProgress';
 
 interface CurriculumOverviewProps {
   stages: StageDefinition[];
   onSelectModule: (module: Module) => void;
+  completedLessons: string[];
+  isComplete: (lessonId: string) => boolean;
 }
 
 const DIFFICULTY_LABEL: Record<string, string> = {
@@ -13,8 +14,7 @@ const DIFFICULTY_LABEL: Record<string, string> = {
   advanced: 'Advanced',
 };
 
-const CurriculumOverview: React.FC<CurriculumOverviewProps> = ({ stages, onSelectModule }) => {
-  const { isComplete, completedLessons } = useProgress();
+const CurriculumOverview: React.FC<CurriculumOverviewProps> = ({ stages, onSelectModule, completedLessons, isComplete }) => {
 
   function moduleProgress(module: Module) {
     const done = module.lessons.filter(l => isComplete(l.id)).length;

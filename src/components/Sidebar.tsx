@@ -1,12 +1,13 @@
 import React, { useState } from 'react';
 import { Module, StageDefinition } from '../types';
-import { useProgress } from '../hooks/useProgress';
 
 interface SidebarProps {
   stages: StageDefinition[];
   activeModuleId: string | null;
   onSelectModule: (module: Module) => void;
   onShowOverview: () => void;
+  completedLessons: string[];
+  isComplete: (lessonId: string) => boolean;
 }
 
 const STAGE_ICONS: Record<string, string> = {
@@ -18,8 +19,7 @@ const STAGE_ICONS: Record<string, string> = {
   improvisation: '🎭',
 };
 
-const Sidebar: React.FC<SidebarProps> = ({ stages, activeModuleId, onSelectModule, onShowOverview }) => {
-  const { isComplete, completedLessons } = useProgress();
+const Sidebar: React.FC<SidebarProps> = ({ stages, activeModuleId, onSelectModule, onShowOverview, completedLessons, isComplete }) => {
   const [collapsedStages, setCollapsedStages] = useState<Set<string>>(new Set());
 
   function toggleStage(stageId: string) {

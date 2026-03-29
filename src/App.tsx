@@ -5,10 +5,14 @@ import ModuleView from './components/ModuleView';
 import { Module } from './types';
 import { stages } from './data/curriculumData';
 import { preloadSamples } from './utils/audioEngine';
+import { useProgress } from './hooks/useProgress';
 
 const App: React.FC = () => {
   const [activeModule, setActiveModule] = useState<Module | null>(null);
   const [showOverview, setShowOverview] = useState(true);
+
+  // Single source of truth for progress — passed as props to all children
+  const { completedLessons, isComplete, markComplete } = useProgress();
 
   // Preload guitar samples in background on first interaction
   useEffect(() => {
@@ -33,13 +37,25 @@ const App: React.FC = () => {
         activeModuleId={activeModule?.id ?? null}
         onSelectModule={handleSelectModule}
         onShowOverview={handleBackToOverview}
+        completedLessons={completedLessons}
+        isComplete={isComplete}
       />
       <div className="main-content">
         {showOverview ? (
-          <CurriculumOverview stages={stages} onSelectModule={handleSelectModule} />
+          <CurriculumOverview
+            stages={stages}
+            onSelectModule={handleSelectModule}
+            completedLessons={completedLessons}
+            isComplete={isComplete}
+          />
         ) : (
           activeModule && (
-            <ModuleView module={activeModule} onBack={handleBackToOverview} />
+            <ModuleView
+              module={activeModule}
+              onBack={handleBackToOverview}
+              isComplete={isComplete}
+              markComplete={markComplete}
+            />
           )
         )}
       </div>

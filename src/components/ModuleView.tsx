@@ -4,11 +4,12 @@ import TabPlayer from './TabPlayer';
 import TabViewer from './TabViewer';
 import ChordDiagram from './ChordDiagram';
 import FretboardVisualizer from './FretboardVisualiser';
-import { useProgress } from '../hooks/useProgress';
 
 interface ModuleViewProps {
   module: Module;
   onBack: () => void;
+  isComplete: (lessonId: string) => boolean;
+  markComplete: (lessonId: string) => void;
 }
 
 // ─── Content Block Renderer ───────────────────────────────────────────────────
@@ -225,8 +226,7 @@ const STAGE_LABELS: Record<string, string> = {
   improvisation: 'Improvisation',
 };
 
-const ModuleView: React.FC<ModuleViewProps> = ({ module, onBack }) => {
-  const { isComplete, markComplete } = useProgress();
+const ModuleView: React.FC<ModuleViewProps> = ({ module, onBack, isComplete, markComplete }) => {
 
   const completedCount = module.lessons.filter(l => isComplete(l.id)).length;
   const progressPct = module.lessons.length > 0
