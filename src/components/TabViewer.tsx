@@ -30,11 +30,16 @@ const TabViewer: React.FC<TabViewerProps> = ({
 }) => {
   const containerRef = useRef<HTMLDivElement>(null);
   const apiRef = useRef<AlphaTabApi | null>(null);
-  const [playState, setPlayState] = useState<PlayState>('stopped');
+  const playState = React.useRef<PlayState>('stopped');
   const [tempo, setTempo] = useState<number>(120);
   const [masterTempo, setMasterTempo] = useState<number>(120);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [cursorX, setCursorX] = useState<number>(-1);
+  const [cursorHeight, setCursorHeight] = useState<number>(0);
+  const rafRef = useRef<number>(0);
+  const startTickRef = useRef<number>(0);
+  const endTickRef = useRef<number>(1);
 
   // ── Init alphaTab ──────────────────────────────────────────────────────────
 
@@ -43,7 +48,7 @@ const TabViewer: React.FC<TabViewerProps> = ({
 
     setLoading(true);
     setError(null);
-    setPlayState('stopped');
+    playState.current = 'stopped';
 
     const settings = new Settings();
 
@@ -51,6 +56,10 @@ const TabViewer: React.FC<TabViewerProps> = ({
     settings.display.staveProfile = StaveProfile.ScoreTab;
     settings.display.layoutMode = LayoutMode.Page;
     settings.display.scale = 0.85;
+
+    // Force SVG renderer (element highlighting only works with SVG)
+    // Use JSON fill to set core.engine since core is readonly
+    settings.fillFromJson({ core: { engine: 'svg' } });
 
     // Restrict to the requested measure range (1-indexed)
     settings.display.startBar = measureStart;
@@ -60,6 +69,7 @@ const TabViewer: React.FC<TabViewerProps> = ({
     settings.player.enablePlayer = true;
     settings.player.enableCursor = true;
     settings.player.enableAnimatedBeatCursor = true;
+    settings.player.enableElementHighlighting = true;
     settings.player.soundFont = '/soundfont/sonivox.sf2';
 
     const api = new AlphaTabApi(containerRef.current, settings);
@@ -85,25 +95,40 @@ const TabViewer: React.FC<TabViewerProps> = ({
 
     api.playerStateChanged.on((e: synth.PlayerStateChangedEventArgs) => {
       if (e.stopped) {
-        setPlayState('stopped');
+        playState.current = 'stopped';
       } else if (e.state === 1 /* Playing */) {
-        setPlayState('playing');
+        playState.current = 'playing';
       } else {
-        setPlayState('paused');
+        playState.current = 'paused';
       }
     });
 
-    api.playerFinished.on(() => {
-      setPlayState('stopped');
+   api.playerFinished.on(() => {
+      playState.current = 'stopped';
+    });
+
+    // Debug: verify element highlighting is working
+    api.playerPositionChanged.on((e: synth.PositionChangedEventArgs) => {
+      if (playState.current === 'playing') {
+        const highlightElements = document.querySelectorAll('.at-highlight');
+        console.log('highlight elements found:', highlightElements.length);
+        if (highlightElements.length > 0) {
+          const computedStyle = window.getComputedStyle(highlightElements[0]);
+          console.log('highlight fill:', computedStyle.fill, 'stroke:', computedStyle.stroke);
+        }
+      }
+    });
+
+    // Debug: check what cursor elements are being rendered
+    api.activeBeatsChanged.on((e: synth.ActiveBeatsChangedEventArgs) => {
+      console.log('activeBeatsChanged:', e.activeBeats?.length, 'beats');
+      const cursorBeat = containerRef.current?.querySelector('.at-cursor-beat');
+      const cursorBar = containerRef.current?.querySelector('.at-cursor-bar');
+      console.log('cursor elements:', { cursorBeat, cursorBar });
     });
 
     // Load the file — second arg is array of track indexes to render
     api.load(`/${file}`, [trackIndex]);
-
-    return () => {
-      api.destroy();
-      apiRef.current = null;
-    };
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [file, trackIndex, measureStart, measureEnd]);
 
@@ -118,7 +143,7 @@ const TabViewer: React.FC<TabViewerProps> = ({
 
   const handlePlayPause = () => {
     if (!apiRef.current) return;
-    if (playState === 'playing') {
+    if (playState.current === 'playing') {
       apiRef.current.pause();
     } else {
       apiRef.current.play();
@@ -128,7 +153,7 @@ const TabViewer: React.FC<TabViewerProps> = ({
   const handleStop = () => {
     if (!apiRef.current) return;
     apiRef.current.stop();
-    setPlayState('stopped');
+    playState.current = 'stopped';
   };
 
   // ─── Render ────────────────────────────────────────────────────────────────
@@ -148,36 +173,33 @@ const TabViewer: React.FC<TabViewerProps> = ({
           Loading notation…
         </div>
       )}
-      {error && (
-        <div className="tab-viewer-error">{error}</div>
-      )}
 
       {/* alphaTab render target — always mounted so alphaTab can attach */}
       <div
         ref={containerRef}
-        className="tab-viewer-canvas"
+        className={`tab-viewer-canvas ${playState.current === 'playing' ? 'tab-viewer-canvas--playing' : ''}`}
         style={{ visibility: loading || error ? 'hidden' : 'visible', height: loading || error ? 0 : 'auto' }}
       />
 
       {/* Controls — shown once loaded */}
       {!loading && !error && (
         <div className="tab-viewer-controls">
-          <button
-            className={`tab-viewer-btn ${playState === 'playing' ? 'tab-viewer-btn--pause' : 'tab-viewer-btn--play'}`}
-            onClick={handlePlayPause}
-            title={playState === 'playing' ? 'Pause' : 'Play'}
-          >
-            {playState === 'playing' ? <PauseIcon /> : <PlayIcon />}
-          </button>
+           <button
+             className={`tab-viewer-btn ${playState.current === 'playing' ? 'tab-viewer-btn--pause' : 'tab-viewer-btn--play'}`}
+             onClick={handlePlayPause}
+             title={playState.current === 'playing' ? 'Pause' : 'Play'}
+           >
+             {playState.current === 'playing' ? <PauseIcon /> : <PlayIcon />}
+           </button>
 
-          <button
-            className="tab-viewer-btn tab-viewer-btn--stop"
-            onClick={handleStop}
-            disabled={playState === 'stopped'}
-            title="Stop / Reset"
-          >
-            <StopIcon />
-          </button>
+           <button
+             className="tab-viewer-btn tab-viewer-btn--stop"
+             onClick={handleStop}
+             disabled={playState.current === 'stopped'}
+             title="Stop / Reset"
+           >
+             <StopIcon />
+           </button>
 
           <div className="tab-viewer-tempo">
             <span className="tab-viewer-tempo-label">BPM</span>
